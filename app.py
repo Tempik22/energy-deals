@@ -197,7 +197,7 @@ class EnergyDeals:
                     self.catalogs.append(event)
                     self.show_offers()
                     self.sources_status.set(" · ".join(
-                        f"{catalog.source} — {catalog.status}"
+                        f"{catalog.source} - {catalog.status}"
                         for catalog in sorted(self.catalogs, key=lambda item: item.source)
                     ))
                 elif event is None:
@@ -236,7 +236,7 @@ class EnergyDeals:
         self.selection.set("")
         self.open_button.state(["disabled"])
         for index, offer in enumerate(ordered):
-            discount = f"−{offer.discount:.0f}%" if offer.discount else "—"
+            discount = f"−{offer.discount:.0f}%" if offer.discount else "-"
             if offer.condition and offer.discount:
                 discount += " по карте"
             item = self.table.insert("", "end", values=(

@@ -233,7 +233,7 @@ class OzonWindow(tk.Toplevel):
             self.show_status(f"Ozon загрузил {len(event.offers)} предложений. {event.delivery_note}")
             self.render()
         else:
-            self.show_status(f"Ozon — {event.status}.")
+            self.show_status(f"Ozon - {event.status}.")
 
     def show_status(self, message: str = ""):
         imported = f" Импортировано из браузера · {len(self.browser_offers)}." if self.browser_offers else ""
