@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Энергетики Ozon — сбор предложений",
+  "version": "1.0.0",
+  "description": "Собирает видимые предложения с открытой вкладки Ozon для приложения Windows.",
+  "permissions": ["activeTab", "scripting", "storage", "clipboardWrite"],
+  "action": {"default_popup": "popup.html"}
+}
